@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidad — Opus Libre</title>
+  <link rel="stylesheet" href="assets/legal.css" />
+</head>
+<body
+  data-title-es="Política de Privacidad — Opus Libre"
+  data-title-en="Privacy Policy — Opus Libre"
+  data-title-pt="Política de Privacidade — Opus Libre"
+  data-title-ja="プライバシーポリシー — Opus Libre"
+  data-title-ko="개인정보처리방침 — Opus Libre"
+>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html" data-internal>
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Opus Libre</span>
+      </a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a href="index.html" data-internal data-nav-key="home">Inicio</a>
+        <a href="privacy.html" data-internal data-nav-key="privacy" aria-current="page">Privacidad</a>
+        <a href="terms.html" data-internal data-nav-key="terms">Términos</a>
+        <a href="dmca.html" data-internal data-nav-key="dmca">DMCA / Licencias</a>
+      </nav>
+      <div class="lang-bar">
+        <div class="lang-pills" role="group" aria-label="Language quick switch">
+          <button type="button" class="lang-pill" data-set-lang="es">ES</button>
+          <button type="button" class="lang-pill" data-set-lang="en">EN</button>
+          <button type="button" class="lang-pill" data-set-lang="pt">PT</button>
+          <button type="button" class="lang-pill" data-set-lang="ja">JA</button>
+          <button type="button" class="lang-pill" data-set-lang="ko">KO</button>
+        </div>
+        <label class="sr-only" for="lang-select">Language</label>
+        <select id="lang-select" class="lang-select">
+          <option value="es">Español (ES)</option>
+          <option value="en">English (EN)</option>
+          <option value="pt">Português (PT)</option>
+          <option value="ja">日本語 (JA)</option>
+          <option value="ko">한국어 (KO)</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <!-- ES -->
+      <section data-lang="es">
+        <h1>Política de Privacidad</h1>
+        <p class="meta">Opus Libre · Última actualización: 2026-12-29 · Público objetivo: 13+</p>
+
+        <h2>1. Cero cuentas y cero datos personales (Local-First)</h2>
+        <p><strong>Opus Libre</strong> no requiere registro ni recopila nombres, correos electrónicos, teléfonos, contactos, ubicación ni identificadores publicitarios. No mantenemos ninguna base de datos de usuarios.</p>
+
+        <h2>2. Datos almacenados únicamente en tu dispositivo</h2>
+        <p>La siguiente información se guarda localmente en <code>user_local.db</code> y nunca se envía a servidores propios:</p>
+        <ul>
+          <li>Favoritos y listas de reproducción locales.</li>
+          <li>Historial reciente y sesiones para el resumen mensual y anual de escucha.</li>
+          <li>Anotaciones y marcadores de partituras PDF.</li>
+          <li>Preferencias de idioma, tema visual, límite de caché y descargas offline.</li>
+        </ul>
+        <p>Puedes eliminar todos estos datos en cualquier momento borrando los datos de la app en los ajustes de Android o desinstalándola.</p>
+
+        <h2>3. Sin anuncios ni rastreadores</h2>
+        <p>No integramos redes publicitarias ni SDKs de analítica de terceros.</p>
+
+        <h2>4. Suscripción Pro y verificación S2S anónima</h2>
+        <p>El plan opcional <strong>Pro ($1.99 USD/mes)</strong> se procesa directamente a través de <strong>Google Play Billing</strong> o <strong>Huawei In-App Purchases (IAP)</strong>. Nuestro servidor sin estado (Cloudflare Worker) recibe únicamente el <code>purchaseToken</code> anónimo emitido por la tienda para verificar el estado con la API oficial de Google o Huawei, ejecutar el <em>acknowledge</em> automático (regla de 72 horas) y emitir un token JWT firmado con Ed25519 (vigencia máxima de 7 días). No almacenamos recibos, direcciones de correo ni información bancaria.</p>
+
+        <h2>5. Solicitudes HTTPS de medios</h2>
+        <p>Al reproducir audio o descargar partituras PDF, tu dispositivo realiza solicitudes HTTPS hacia nuestra red de distribución. Como en cualquier conexión web estándar, el proveedor de red procesa temporalmente la dirección IP técnica únicamente para entregar el archivo y mitigar abuso automatizado.</p>
+
+        <h2>6. Menores de edad (13+)</h2>
+        <p>La aplicación no está dirigida a menores de 13 años y no recopila conscientemente información personal de niños.</p>
+
+        <h2>7. Alcance regional y cambios</h2>
+        <p>En Fase 1, la app se distribuye en América Latina, Estados Unidos, Canadá, Japón, Corea del Sur, Australia y Nueva Zelanda, excluyendo el EEE, Reino Unido y China Continental. Cualquier cambio relevante se publicará en esta página con su nueva fecha.</p>
+
+        <h2>8. Contacto</h2>
+        <p>Para dudas sobre privacidad: <a href="mailto:derechos@opuslibre.example">derechos@opuslibre.example</a></p>
+      </section>
+
+      <!-- EN -->
+      <section data-lang="en">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Opus Libre · Last updated: 2026-12-29 · Target audience: 13+</p>
+
+        <h2>1. No Accounts &amp; No Personal Data (Local-First)</h2>
+        <p><strong>Opus Libre</strong> does not require account registration and does not collect names, email addresses, phone numbers, contacts, location, or advertising IDs. We operate no user database.</p>
+
+        <h2>2. Data Stored Strictly on Your Device</h2>
+        <p>The following information stays locally in <code>user_local.db</code> and is never transmitted to our servers:</p>
+        <ul>
+          <li>Favorites and local playlists.</li>
+          <li>Recent playback history and monthly/annual listening recap statistics.</li>
+          <li>PDF score annotations and page bookmarks.</li>
+          <li>Language, theme, cache limit preferences, and offline downloads.</li>
+        </ul>
+        <p>You can erase all local data anytime by clearing app storage in Android settings or uninstalling the app.</p>
+
+        <h2>3. No Ads or Third-Party Trackers</h2>
+        <p>We do not include advertising networks or third-party analytics SDKs.</p>
+
+        <h2>4. Pro Subscription &amp; Anonymous S2S Verification</h2>
+        <p>The optional <strong>Pro plan ($1.99 USD/month)</strong> is billed exclusively through <strong>Google Play Billing</strong> or <strong>Huawei In-App Purchases (IAP)</strong>. Our stateless Cloudflare Worker receives only the anonymous store-issued <code>purchaseToken</code> to verify the receipt against the official store API, acknowledge purchases automatically within 72 hours, and return a short-lived Ed25519-signed JWT (max 7 days). No billing details, emails, or PII are stored.</p>
+
+        <h2>5. HTTPS Media Delivery</h2>
+        <p>When streaming audio or downloading PDF scores, your device makes standard HTTPS requests to our CDN. As with any HTTPS request, technical IP addresses are processed transiently solely to deliver media files and mitigate automated abuse.</p>
+
+        <h2>6. Children (13+)</h2>
+        <p>This app is intended for users aged 13 and older and does not knowingly collect personal data from children.</p>
+
+        <h2>7. Regional Scope &amp; Updates</h2>
+        <p>Phase 1 distribution covers Latin America, the United States, Canada, Japan, South Korea, Australia, and New Zealand (excluding the EEA, United Kingdom, and Mainland China). Material changes will be posted here with an updated date.</p>
+
+        <h2>8. Contact</h2>
+        <p>For privacy inquiries: <a href="mailto:derechos@opuslibre.example">derechos@opuslibre.example</a></p>
+      </section>
+
+      <!-- PT -->
+      <section data-lang="pt">
+        <h1>Política de Privacidade</h1>
+        <p class="meta">Opus Libre · Última atualização: 2026-12-29 · Público-alvo: 13+</p>
+
+        <h2>1. Sem contas e sem dados pessoais (Local-First)</h2>
+        <p>O <strong>Opus Libre</strong> não exige cadastro e não coleta nomes, e-mails, telefones, contatos, localização ou IDs de publicidade. Não mantemos banco de dados de usuários.</p>
+
+        <h2>2. Dados armazenados apenas no seu dispositivo</h2>
+        <p>As informações abaixo ficam salvas localmente em <code>user_local.db</code> e nunca são enviadas aos nossos servidores:</p>
+        <ul>
+          <li>Favoritos e playlists locais.</li>
+          <li>Histórico recente e estatísticas do resumo mensal e anual.</li>
+          <li>Anotações e marcadores de partituras em PDF.</li>
+          <li>Preferências de idioma, tema, limite de cache e downloads offline.</li>
+        </ul>
+        <p>Você pode apagar tudo a qualquer momento limpando os dados do app nas configurações do Android ou desinstalando-o.</p>
+
+        <h2>3. Sem anúncios ou rastreadores</h2>
+        <p>Não utilizamos redes de anúncios nem SDKs de análise de terceiros.</p>
+
+        <h2>4. Assinatura Pro e verificação S2S anônima</h2>
+        <p>A assinatura opcional <strong>Pro ($1.99 USD/mês)</strong> é processada diretamente pelo <strong>Google Play Billing</strong> ou <strong>Huawei In-App Purchases (IAP)</strong>. Nosso Cloudflare Worker sem estado recebe apenas o <code>purchaseToken</code> anônimo para validar o recibo junto à loja oficial, confirmar a compra em até 72 horas (<em>acknowledge</em>) e emitir um JWT assinado com Ed25519 (validade máxima de 7 dias). Não armazenamos dados pessoais nem financeiros.</p>
+
+        <h2>5. Entrega de mídia via HTTPS</h2>
+        <p>Ao reproduzir áudio ou baixar partituras, o dispositivo faz requisições HTTPS padrão. Como em qualquer conexão de internet, o endereço IP técnico é processado de forma transitória apenas para entregar o conteúdo e prevenir abusos.</p>
+
+        <h2>6. Menores de idade (13+)</h2>
+        <p>O aplicativo não é destinado a menores de 13 anos e não coleta intencionalmente dados pessoais de crianças.</p>
+
+        <h2>7. Escopo regional e atualizações</h2>
+        <p>Na Fase 1, o aplicativo é distribuído na América Latina, Estados Unidos, Canadá, Japão, Coreia do Sul, Austrália e Nova Zelândia (excluindo EEE, Reino Unido e China Continental). Atualizações relevantes serão publicadas nesta página.</p>
+
+        <h2>8. Contato</h2>
+        <p>Dúvidas sobre privacidade: <a href="mailto:derechos@opuslibre.example">derechos@opuslibre.example</a></p>
+      </section>
+
+      <!-- JA -->
+      <section data-lang="ja">
+        <h1>プライバシーポリシー</h1>
+        <p class="meta">Opus Libre · 最終更新日: 2026-12-29 · 対象年齢: 13歳以上</p>
+
+        <h2>1. アカウント不要・個人情報非収集（ローカルファースト）</h2>
+        <p><strong>Opus Libre</strong> はアカウント登録を必要とせず、氏名・メールアドレス・電話番号・連絡先・位置情報・広告IDを収集しません。当社側でユーザーデータベースを運用することはありません。</p>
+
+        <h2>2. 端末内にのみ保存されるデータ</h2>
+        <p>以下の情報は端末内の <code>user_local.db</code> にのみ保存され、当社サーバーに送信されることはありません。</p>
+        <ul>
+          <li>お気に入りおよびローカルプレイリスト</li>
+          <li>再生履歴および月間・年間リスニングレポート</li>
+          <li>PDF楽譜への書き込み注釈およびブックマーク</li>
+          <li>言語・テーマ・キャッシュ上限設定およびオフライン保存データ</li>
+        </ul>
+        <p>Androidの設定からアプリデータを消去するか、アンインストールすることですべて削除できます。</p>
+
+        <h2>3. 広告・サードパーティートラッカーなし</h2>
+        <p>本アプリには広告SDKおよび第三者解析SDKを組み込んでいません。</p>
+
+        <h2>4. Proサブスクリプションと匿名S2S検証</h2>
+        <p>任意の <strong>Proプラン（月額 $1.99 USD）</strong> の課金は <strong>Google Play Billing</strong> または <strong>Huawei IAP</strong> により直接処理されます。当社のステートレスなCloudflare Workerは、ストア発行の匿名 <code>purchaseToken</code> のみを受け取り、公式APIで有効性を確認・72時間以内の自動確認（<em>acknowledge</em>）を行い、Ed25519署名付きJWT（最大有効期限7日）を返却します。個人情報や決済情報は保存しません。</p>
+
+        <h2>5. HTTPSによるメディア配信</h2>
+        <p>音声ストリーミングやPDF取得時には標準的なHTTPS通信を行います。通信の配信および不正利用防止のため、技術的なIPアドレスが配信基盤で一時的に処理される場合があります。</p>
+
+        <h2>6. 未成年者の利用（13歳以上）</h2>
+        <p>本アプリは13歳以上を対象としており、13歳未満の児童から意図的に個人情報を収集することはありません。</p>
+
+        <h2>7. 提供地域および改定</h2>
+        <p>フェーズ1では中南米、米国、カナダ、日本、韓国、オーストラリア、ニュージーランドで提供されます（EEA・英国・中国本土は対象外）。重要な改定時は本ページの更新日を変更してお知らせします。</p>
+
+        <h2>8. お問い合わせ</h2>
+        <p>プライバシーに関するご連絡先: <a href="mailto:derechos@opuslibre.example">derechos@opuslibre.example</a></p>
+      </section>
+
+      <!-- KO -->
+      <section data-lang="ko">
+        <h1>개인정보처리방침</h1>
+        <p class="meta">Opus Libre · 최종 업데이트: 2026-12-29 · 이용 대상: 만 13세 이상</p>
+
+        <h2>1. 계정 없음 및 개인정보 미수집 (Local-First)</h2>
+        <p><strong>Opus Libre</strong>는 회원가입을 요구하지 않으며 이름, 이메일, 전화번호, 연락처, 위치정보, 광고 식별자를 수집하지 않습니다. 당사는 사용자 데이터베이스를 운영하지 않습니다.</p>
+
+        <h2>2. 기기 내부에만 저장되는 데이터</h2>
+        <p>다음 정보는 기기 내 <code>user_local.db</code>에만 저장되며 외부 서버로 전송되지 않습니다.</p>
+        <ul>
+          <li>즐겨찾기 및 로컬 플레이리스트</li>
+          <li>최근 재생 기록 및 월간·연간 청취 요약 통계</li>
+          <li>PDF 악보 필기 주석 및 페이지 북마크</li>
+          <li>언어, 테마, 캐시 용량 설정 및 오프라인 다운로드 파일</li>
+        </ul>
+        <p>Android 설정에서 앱 데이터를 삭제하거나 앱을 제거하면 모든 데이터가 즉시 삭제됩니다.</p>
+
+        <h2>3. 광고 및 제3자 추적 SDK 없음</h2>
+        <p>본 앱에는 광고 네트워크나 제3자 분석 SDK가 포함되어 있지 않습니다.</p>
+
+        <h2>4. Pro 구독 및 익명 S2S 결제 검증</h2>
+        <p>선택 사항인 <strong>Pro 플랜(월 $1.99 USD)</strong> 결제는 <strong>Google Play Billing</strong> 또는 <strong>Huawei IAP</strong>에서 직접 처리됩니다. 당사의 무상태(stateless) Cloudflare Worker는 스토어가 발급한 익명 <code>purchaseToken</code>만 전달받아 공식 스토어 API로 검증하고 72시간 내 자동 확인(<em>acknowledge</em>)을 수행한 뒤, Ed25519 서명 JWT(최대 7일 유효)를 발급합니다. 결제 정보나 개인식별정보는 저장하지 않습니다.</p>
+
+        <h2>5. HTTPS 미디어 전송</h2>
+        <p>음원 스트리밍 및 PDF 악보 다운로드 시 표준 HTTPS 요청이 이루어지며, 파일 전송 및 자동화 남용 방지를 위해 네트워크 인프라에서 기술적 IP 주소가 일시적으로 처리될 수 있습니다.</p>
+
+        <h2>6. 아동 보호 (만 13세 이상)</h2>
+        <p>본 앱은 만 13세 이상 이용자를 대상으로 하며, 만 13세 미만 아동의 개인정보를 고의로 수집하지 않습니다.</p>
+
+        <h2>7. 제공 지역 및 방침 변경</h2>
+        <p>1단계 배포 지역은 중남미, 미국, 캐나다, 대한민국, 일본, 호주, 뉴질랜드이며 EEA, 영국, 중국 본토는 제외됩니다. 중요 변경 사항은 본 페이지에 업데이트 일자와 함께 공지됩니다.</p>
+
+        <h2>8. 문의처</h2>
+        <p>개인정보 관련 문의: <a href="mailto:derechos@opuslibre.example">derechos@opuslibre.example</a></p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <span>Opus Libre · Placeholder brand</span>
+    <span><a href="mailto:derechos@opuslibre.example">derechos@opuslibre.example</a></span>
+  </footer>
+
+  <script src="assets/legal.js"></script>
+</body>
+</html>
